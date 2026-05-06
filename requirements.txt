@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+xgboost
+scipy
+jupyter
+ipython
+ipykernel
+streamlit
+flask
+flask-cors
+pytest
+black
+pylint
